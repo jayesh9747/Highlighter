@@ -1,0 +1,20 @@
+{
+  "name": "highliter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web highlighting and notes MVP with browser extension, Express API, and React dashboard.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @highliter/shared && npm run build --workspace @highliter/api && npm run build --workspace @highliter/dashboard && npm run build --workspace @highliter/extension",
+    "test": "npm run build --workspace @highliter/shared && npm run test --workspace @highliter/api && npm run test --workspace @highliter/extension",
+    "dev:api": "npm run dev --workspace @highliter/api",
+    "dev:dashboard": "npm run dev --workspace @highliter/dashboard",
+    "dev:extension": "npm run dev --workspace @highliter/extension"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
